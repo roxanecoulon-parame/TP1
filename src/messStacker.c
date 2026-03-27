@@ -10,3 +10,15 @@ char* getMessStackerVersion(){
     
     return MESS_STAKER_VERSION;
 }
+
+
+
+//Exo 8 : Définition d'une structure pour les messages 
+typedef struct st_message {
+
+    uint8_t cmd;
+    char* data = malloc(SIZE_MAX_DATA); // data fera au maximum 57 octets
+    uint8_t size ; //indiquera le nombre d’octets à considérer pour le contenu dans le tableau data
+    uint8_t checksum;
+
+} Message;
